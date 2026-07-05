@@ -1,0 +1,14 @@
+# Hospital Dashboard — production dependencies
+# (deploy alongside app.py and .streamlit/config.toml)
+streamlit>=1.36
+pandas>=2.0
+plotly>=5.18
+matplotlib>=3.7
+reportlab>=4.0
+Pillow>=10.0
+numpy>=1.24
+# optional: enables drag-and-drop in the "Dashboard layout" editor
+streamlit-sortables>=0.3.1
+python-pptx>=1.0
+# optional: enables Excel (.xlsx) import — CSV works without it
+openpyxl>=3.1
